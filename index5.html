@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title></title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <header>
+        <h1>Mi página Básica</h1>
+        <nav>
+            <a href="#Inicio">Inicio</a>
+            <a href="#Info">Info</a>
+            <a href="#Contacto">Contacto</a>
+        </nav>
+    </header>
+    
+    <main>
+        <section id="Inicio">
+            <h2>Inicio</h2>
+            <p>Esta página usa <b>Pseudoclases</b> como <code>:hover</code>, <code>:focus</code> y 
+            <code>:valid</code> <code>:invalid</code>.
+        </p>
+
+        <a class="btn" href="#contancto">Ir al formulario</a>
+        </section>
+
+        <section id="info">
+            <h2>Info</h2>
+            <div class="cards">
+                <div class="card">
+                    <h3>Tarjeta 1</h3>
+                    <p>Pasa el mouse encima para ver <code>:hover</code>.
+                    </p>
+                </div>
+
+                <div class="card">
+                    <h3>Tarjeta 2</h3>
+                    <p>En movil se acomodan una debajo de otra.</p>
+                </div>
+
+                <div class="card">
+                    <h3>Tarjeta 3</h3>
+                    <p>En movil se acomodan una debajo de otra.</p>
+                </div>
+
+                <div class="card">
+                    <h3>Tarjeta 4</h3>
+                    <p>En movil se acomodan una debajo de otra.</p>
+                </div>
+
+                <div class="card">
+                    <h3>Tarjeta 5</h3>
+                    <p>En movil se acomodan una debajo de otra.</p>
+                </div>
+
+                <div class="card">
+                    <h3>Tarjeta 6</h3>
+                    <p>En movil se acomodan una debajo de otra.</p>
+                </div>
+
+                <div class="card">
+                    <h3>Tarjeta 7</h3>
+                    <p>En movil se acomodan una debajo de otra.</p>
+                </div>
+
+                <div class="card">
+                    <h3>Tarjeta 8</h3>
+                    <p>En movil se acomodan una debajo de otra.</p>
+                </div>
+            </div>
+        </section>
+
+        <section id="Contacto">
+            <h2>Contacto</h2>
+
+            <form>
+                <label>
+                    Nombre:
+                    <input type"text" required minlength="3" placeholder="Tu nombre"/>
+                    </label>
+
+                    <label>
+                        Email:
+                        <input type="email" required placeholder="correo@gmail"
+                    </label>
+                <label>
+                    Mensaje:
+                    <textarea required minlength="10" placeholder="Escribe algo..."></textarea>
+                </label>
+
+                <label class="check">
+                    <input type="checkbox" required/>
+                    Acepto terminos
+                    </label>
+
+                    <button type="submit">Enviar</button>
+            </form>
+        </section>
+    </main>
+
+    <footer>
+        &copy;Todos los derechos reservados- Página básica
+    </footer>
+</body>
+</html>
